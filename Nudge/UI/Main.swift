@@ -634,7 +634,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         let content = UNMutableNotificationContent()
         content.title = UserInterfaceVariables.applicationTerminatedTitleText.localized(desiredLanguage: getDesiredLanguage())
         content.subtitle = "(\(applicationIdentifier))"
-        content.title = UserInterfaceVariables.applicationTerminatedBodyText.localized(desiredLanguage: getDesiredLanguage())
+        content.body = UserInterfaceVariables.applicationTerminatedBodyText.localized(desiredLanguage: getDesiredLanguage())
         content.categoryIdentifier = "alert"
         content.sound = UNNotificationSound.default
         content.attachments = []
